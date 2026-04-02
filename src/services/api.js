@@ -1,4 +1,5 @@
-const API_URL = "http://localhost:8080/api";
+// If the link is from Render, it typically ends with .onrender.com. Adjust if necessary.
+const API_URL = "https://srv-d7722mh4tr6s738e8urg.onrender.com/api";
 
 // Register
 export const registerUser = async (name, email, password, role = "student") => {
